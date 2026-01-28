@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Compression Tool</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🖼 Image Compression Tool</h1>
+        <form id="compressForm" method="POST" enctype="multipart/form-data">
+            <input type="file" name="image" id="imageInput" accept="image/*" required><br>
+
+            <label for="quality">Quality: <span id="qualityValue">50</span></label><br>
+            <input type="range" id="quality" name="quality" min="10" max="100" value="50"><br>
+
+            <button type="submit">Compress Image</button>
+        </form>
+        <div id="previewSize"></div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
